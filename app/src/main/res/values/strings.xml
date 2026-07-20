@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Witness</string>
+
+    <string name="setup_title">Keep Whitness running</string>
+    <string name="battery_body">Whitness records continuously in the background, so Android must not be allowed to put it to sleep.\n\n1. Tap \"Allow background battery use\" below and confirm when the system asks.\n2. In app settings, make sure background activity is allowed.\n\nYou can only continue once this is done.</string>
+    <string name="battery_button">Allow background battery use</string>
+    <string name="app_settings_button">Open app settings</string>
+    <string name="battery_pending">Not set up yet — complete both steps, then return here.</string>
+    <string name="battery_done">Done — battery optimisation is off for Whitness.</string>
+
+    <string name="perm_title">Permissions</string>
+    <string name="perm_body">Whitness needs the camera and microphone to record video and sound, and notifications to show the recording status.</string>
+    <string name="grant_button">Grant permissions</string>
+    <string name="perm_hint">If the system dialog no longer appears, grant the permissions in app settings instead.</string>
+
+    <string name="start">START</string>
+    <string name="stop">STOP</string>
+    <string name="ready">Ready</string>
+    <string name="recording">Recording…</string>
+    <string name="saving">Saving…</string>
+    <string name="save_last">Save the last:</string>
+    <string name="custom">Custom</string>
+    <string name="custom_title">Custom duration</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="preview_hint">Camera preview appears while recording</string>
+
+    <string name="channel_name">Recording</string>
+    <string name="notif_title">Whitness is recording</string>
+    <string name="notif_text">Rolling 1-hour buffer is active.</string>
+
+    <string name="not_recording">Not recording</string>
+    <string name="no_footage">Nothing recorded yet</string>
+    <string name="save_in_progress">A save is already in progress</string>
+    <string name="saved_msg">Saved last %1$s to WhitnessRecordings</string>
+    <string name="err_camera">Camera unavailable</string>
+    <string name="err_recorder">Recorder failed</string>
+    <string name="err_save">Save failed</string>
+</resources>

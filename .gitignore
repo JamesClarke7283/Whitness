@@ -1,0 +1,30 @@
+# Gradle & build output
+.gradle/
+build/
+app/build/
+.kotlin/
+
+# Binaries
+*.apk
+*.aab
+*.aar
+*.ap_
+*.dex
+*.class
+
+# Signing material
+*.keystore
+*.jks
+*.p12
+
+# Android Studio / IDE
+*.iml
+.idea/
+local.properties
+captures/
+.externalNativeBuild
+.cxx/
+
+# OS
+.DS_Store
+Thumbs.db
